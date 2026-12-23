@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One-Time Password</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f6f9;
+            font-family: Arial, sans-serif;
+            color: #1e293b;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 0;
+            font-size: 24px;
+        }
+
+        .message {
+            color: #64748b;
+            font-size: 16px;
+        }
+
+        .otp {
+            background: #f1f5f9;
+            padding: 20px 12px;
+            margin: 20px 0;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: clamp(20px, 5vw, 28px);
+            font-weight: bold;
+            letter-spacing: 2px;
+            overflow-wrap: anywhere;
+        }
+
+        .expiry {
+            color: #b45309;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 13px;
+            line-height: 1.6;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>One-Time Password</h2>
+
+        <p class="message">
+            Your one-time password is:
+        </p>
+
+        <div class="otp">
+            gdKUMFf47v%d?9_2
+        </div>
+
+        <p class="expiry">
+            Expires in 7 days.
+        </p>
+
+        <div class="footer">
+            For your security, do not share this
+            password with anyone.
+        </div>
+
+    </div>
+
+</body>
+</html>
